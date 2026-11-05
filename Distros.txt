@@ -12,6 +12,7 @@ bodhi.fedoraproject.org
 boum.org
 bugzilla.kernel.org
 bugzilla.redhat.com
+cdn.fwupd.org
 centos.org
 communityblog.fedoraproject.org
 conncheck.opensuse.com
